@@ -1,0 +1,5 @@
+input:focus {
+  outline: none !important;
+  background-color: rgb(98, 124, 145);
+  color: rgb(201, 198, 198);
+}
